@@ -46,7 +46,6 @@ Instead of simply displaying popular products, GlowGuide considers individual pr
 GlowGuide aims to solve these problems through personalization, explainable recommendations, and a unified beauty experience.
 
 <p align = "center">
-  <img width="421" height="242" alt="image" src="https://github.com/user-attachments/assets/eff63c54-b4f4-4acc-ba40-2b0a9bfd27af" />
 <img width="428" height="243" alt="image" src="https://github.com/user-attachments/assets/674b9332-b62e-4b5a-9b54-154b0a6845c0" />
 </p>
 ---
@@ -111,7 +110,7 @@ Learn how to recreate different looks through guided tutorials.
 - Completed tutorials saved to history.
 <p align = "center">
   <img width="493" height="435" alt="image" src="https://github.com/user-attachments/assets/ef7f623a-eb16-4db3-b92e-9c93d30cc990" />
-  <img width="491" height="409" alt="image" src="https://github.com/user-attachments/assets/7eaef375-65da-4b0e-a4b6-3e96f8715289" />
+  <img width="493" height="409" alt="image" src="https://github.com/user-attachments/assets/7eaef375-65da-4b0e-a4b6-3e96f8715289" />
 </p>
 
 
@@ -145,7 +144,6 @@ Build and maintain a daily skincare routine.
 - Streak tracking to encourage consistency.
 <p align = "center">
 <img width="930" height="334" alt="image" src="https://github.com/user-attachments/assets/9d1bdec2-3b32-426b-8ee7-68e4f5975455" />
-<img width="913" height="334" alt="image" src="https://github.com/user-attachments/assets/3fe21120-5d90-471c-9173-bb778b3ef155" />
 </p>
 
 
@@ -158,8 +156,6 @@ Keep your beauty collection organized.
 - Track products used in makeup looks and tutorials.
 <p align = "center">
 <img width="915" height="386" alt="image" src="https://github.com/user-attachments/assets/e89c09c3-99ab-41d2-aa99-ee0bf45153db" />
-<img width="516" height="312" alt="image" src="https://github.com/user-attachments/assets/0074ca51-9d8a-4ded-9178-bec17f5dc536" />
-<img width="420" height="312" alt="image" src="https://github.com/user-attachments/assets/f5416343-c3ea-4b5c-a22f-10768dc255d5" />
 </p>
 
 
