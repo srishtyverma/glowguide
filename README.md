@@ -62,14 +62,11 @@ Create a beauty profile based on your preferences and skin characteristics.
 - Personal budget preferences.
 
 Your profile becomes the foundation for personalized recommendations.
-<p align = "center">
+
   <div align="center">
   <img width="421" height="245" alt="image" src="https://github.com/user-attachments/assets/83fb7fcc-99d9-455c-ac37-df6b07b85489" />
   <img width="421" height="245" alt="image" src="https://github.com/user-attachments/assets/4e56cc26-f1e6-4547-a1b0-5b51acf8411e" />
   </div>
-  <img width="912" height="424" alt="image" src="https://github.com/user-attachments/assets/47447c3c-c0e7-489d-943b-0eb27b8e62e7" />
-  <img width="912" height="382" alt="image" src="https://github.com/user-attachments/assets/d936cf4c-6383-49dd-a394-99ae6a4e8def" />
-</p>
 
 ### 2. Explainable Product Recommendations
 Not just recommendations — understand why a product matches you.
@@ -88,6 +85,7 @@ Every recommended product receives a match percentage based on multiple factors:
 The scoring engine calculates a weighted match, applies relevant brand bonuses and avoided-ingredient penalties, and presents the results with understandable explanations.
 <p align = "center">
 <img width="431" height="239" alt="image" src="https://github.com/user-attachments/assets/72843af6-47de-44c8-8f46-6faf6a5e87fd" />
+  <img width="912" height="382" alt="image" src="https://github.com/user-attachments/assets/d936cf4c-6383-49dd-a394-99ae6a4e8def" />
 </p>
 
 ### 3. Shop a Look
