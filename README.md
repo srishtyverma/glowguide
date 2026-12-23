@@ -1,48 +1,385 @@
-# GlowGuide
+# 🌸 GlowGuide — Beauty Advice That Actually Fits You
 
-Makeup and skincare matched to your skin, and to what you already own. A static, installable web app for an HCI course project.
-No build step and no server. Everything runs in the browser, and photos never leave the device.
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Live-ec8eb5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Project-HCI%20Course%20Project-dc789e?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Platform-Web%20%7C%20PWA-e8a4bc?style=for-the-badge" />
+</p>
 
-## Deploy on Vercel (about 2 minutes)
+<p align="center">
+  <b>Personalized beauty recommendations. Smarter skincare. A beauty routine that makes sense.</b>
+</p>
 
-Option A, command line:
+<p align="center">
+  GlowGuide helps you discover makeup and skincare products that match your skin, your preferences, your budget, and even the products you already own.
+</p>
 
-    npm i -g vercel
-    cd glowguide
-    vercel --prod
+<p align="center">
+  🌷 <a href="https://glowguide-ten.vercel.app/"><b>Explore GlowGuide — Live Demo</b></a> 🌷
+</p>
 
-Accept the defaults. When asked for a framework choose "Other"; there is no build command and the output directory is `.`.
+<p align = "center">
+    <img width="932" height="429" alt="image" src="https://github.com/user-attachments/assets/94eb1f68-20ac-4260-8d7f-211a095b4187" />
+    <img width="912" height="424" alt="image" src="https://github.com/user-attachments/assets/47447c3c-c0e7-489d-943b-0eb27b8e62e7" />
+</p>
+---
 
-Option B, GitHub:
+## ✨ What is GlowGuide?
 
-1. Push this folder to a new GitHub repository.
-2. On vercel.com choose Add New, Project, import the repository.
-3. Framework preset "Other", leave Build Command empty, Output Directory `.`, then Deploy.
+Choosing makeup and skincare shouldn't feel like guesswork.
 
-`vercel.json` already sets security headers, camera permission for the selfie feature, and the right cache rules for the service worker.
+With hundreds of products, confusing ingredients, different skin types, undertones, finishes, and price ranges, finding the right beauty products can be overwhelming.
 
-## Other hosts
+**GlowGuide brings everything together in one place.**
 
-- Netlify: drag the folder onto app.netlify.com/drop.
-- GitHub Pages: push, then Settings, Pages, deploy from the main branch root.
+It is a personalized beauty companion designed primarily for students and young professionals who want practical beauty recommendations without unnecessary spending.
 
-## What is in this version
+Instead of simply displaying popular products, GlowGuide considers individual preferences and explains *why* a product is recommended.
 
-- Single pink palette built on #F9B2D7, responsive from phones to desktops
-- Every screen has its own URL hash, so the browser Back and Forward buttons work, including each tutorial step
-- Welcome, log in, log out, backup and restore, delete account
-- Settings: theme, text size, spacing, animation, start screen, read-aloud
-- HCI principles page (#principles) mapping each course principle to the app
+### 💗 Why GlowGuide?
 
-## Files
+- Beauty recommendations often don't account for individual skin characteristics.
+- People end up purchasing products that don't suit their skin or preferences.
+- Skincare routines can be confusing to build and maintain.
+- People often don't know how to use the products they already own.
+- Finding affordable alternatives to unavailable or unsuitable products takes time.
 
-- `index.html`: the whole app (HTML, CSS, JavaScript)
-- `manifest.webmanifest`, `icon-*.png`, `icon.svg`: install to home screen
-- `sw.js`: offline cache
-- `vercel.json`: hosting config
+GlowGuide aims to solve these problems through personalization, explainable recommendations, and a unified beauty experience.
 
-## Notes
+---
 
-- Camera access needs HTTPS, which Vercel provides.
-- The catalogue is demo data with indicative prices. Store buttons open a search on Nykaa, Myntra, Amazon.in, Tira and Purplle.
-- Profile, Beauty Bag, wishlist and routine history are saved in the browser (localStorage).
+## 💄 Features
+
+### 1. Personalized Beauty Profile
+Create a beauty profile based on your preferences and skin characteristics.
+
+- Selfie-assisted undertone estimation, confirmed by the user.
+- Skin type and skin concerns.
+- Skin finish and depth preferences.
+- Personal budget preferences.
+
+Your profile becomes the foundation for personalized recommendations.
+
+### 2. Explainable Product Recommendations
+Not just recommendations — understand why a product matches you.
+
+Every recommended product receives a match percentage based on multiple factors:
+
+| Matching Factor | Weight |
+|---|---:|
+| Undertone and depth | 30% |
+| Skin type | 25% |
+| Look colour | 20% |
+| Finish | 10% |
+| Budget | 10% |
+| Popularity | 5% |
+
+The scoring engine calculates a weighted match, applies relevant brand bonuses and avoided-ingredient penalties, and presents the results with understandable explanations.
+
+### 3. Shop a Look
+Have a particular makeup aesthetic in mind?
+
+- Explore nine curated makeup looks.
+- Describe the vibe you're going for.
+- Upload an inspiration photo.
+- Discover products that help recreate the look.
+
+### 4. Interactive Makeup Tutorials
+Learn how to recreate different looks through guided tutorials.
+
+- One step per screen.
+- Previous and Next navigation.
+- Timers for waiting steps.
+- Swipe, keyboard, and voice navigation.
+- Product swap options.
+- Completed tutorials saved to history.
+
+### 5. Smart Product Alternatives
+Don't have a particular product? Find something similar.
+
+Choose from six reasons:
+
+- Too expensive
+- Unavailable
+- Dislike the brand
+- I own something similar
+- Ingredient preference
+- Looking for a cheaper option
+
+GlowGuide searches your Beauty Bag first and then suggests up to four similar products.
+
+Similarity considers colour family, finish, coverage, skin suitability, and price.
+
+### 6. Personalized Skincare Routine
+Build and maintain a daily skincare routine.
+
+- Morning and night routines.
+- Different activities for each weekday.
+- Cleanse, tone, treat, moisturize, sunscreen, and other routine steps.
+- Daily completion tracking.
+- Streak tracking to encourage consistency.
+
+### 7. Beauty Bag & Wishlist
+Keep your beauty collection organized.
+
+- Track products you already own.
+- Save products for later.
+- Maintain your wishlist.
+- Track products used in makeup looks and tutorials.
+
+### 8. Personalized Settings
+Customize the experience to your preferences.
+
+- Theme selection.
+- Text size.
+- Interface spacing.
+- Animation preferences.
+- Custom start screen.
+- Read-aloud support.
+
+---
+
+## 🧭 How It Works
+
+The typical user journey:
+
+1. **Welcome** — Start exploring GlowGuide.
+2. **Set up your profile** — Add your skin characteristics, preferences, selfie, and budget.
+3. **Explore your dashboard** — Access the different beauty tools.
+4. **Discover** — Browse personalized products, curated looks, tutorials, and skincare routines.
+5. **Personalize further** — Save products, find alternatives, and track your beauty collection.
+
+The application is designed around simple navigation, consistent interactions, and clear feedback.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Responsive interface and styling |
+| Vanilla JavaScript | Application logic and interactions |
+| Supabase | Authentication and database connectivity |
+| PostgreSQL | Structured data storage |
+| Supabase REST API | Communication with the database |
+| LocalStorage | Local persistence and fast state access |
+| Service Workers | Offline caching and PWA support |
+| Vercel | Deployment and hosting |
+
+The application uses a lightweight architecture without a traditional frontend build pipeline.
+
+---
+
+## 🏗️ Architecture
+
+GlowGuide follows a modular client-side architecture organized around five main layers:
+
+| Layer | Responsibility |
+|---|---|
+| Data | Product catalogue and makeup looks |
+| Engine | Product scoring and matching |
+| State | Persistent and temporary application state |
+| Views | Rendering the interface |
+| Controller | Event handling and navigation |
+
+### Application Flow
+
+```text
+          User Interaction
+                 |
+                 v
+          Event Handler
+                 |
+                 v
+          Update State
+                 |
+          +------+------+
+          |             |
+          v             v
+      LocalStorage   Application
+                     Routing
+                         |
+                         v
+                    Render View
+                         |
+                         v
+                    User Interface
+```
+
+### Database Architecture
+
+GlowGuide uses Supabase for authentication and database connectivity.
+
+The database includes:
+
+- `profiles` — User profile information.
+- `bag_items` — Products owned by users.
+- `wishlist_items` — Saved products.
+- `saved_looks` — Saved makeup looks.
+- `tutorial_history` — Completed tutorials.
+- `routine_log` — Skincare routine activity.
+- `overrides` — User-specific routine customizations.
+- `products` — Shared product catalogue.
+
+The product catalogue contains approximately **845 products**. User-specific data is associated with authenticated users, with Row Level Security (RLS) used to protect database access.
+
+---
+
+## 🎯 Human-Computer Interaction (HCI) Principles
+
+GlowGuide was developed as a Human-Computer Interaction course project, with usability and user experience as important design considerations.
+
+Some of the principles reflected in the application include:
+
+| HCI Principle | Implementation |
+|---|---|
+| User Control and Freedom | Back/Forward navigation, undoable navigation choices, and customizable settings |
+| Consistency | Consistent layouts, colours, controls, and interaction patterns |
+| Visibility of System Status | Match percentages, progress indicators, and routine streaks |
+| Recognition Rather Than Recall | Product images, saved items, and guided tutorials |
+| Flexibility and Efficiency | Voice, swipe, keyboard, and button navigation |
+| Error Prevention | User-confirmed undertone estimates and profile-based recommendations |
+| Accessibility | Adjustable text size, spacing, and read-aloud support |
+
+A dedicated HCI principles page is also available inside the application.
+
+---
+
+## 📱 Progressive Web App (PWA)
+
+GlowGuide is designed to work as an installable web application.
+
+- Installable on supported devices.
+- Service-worker-based offline caching.
+- Responsive layouts for mobile and desktop.
+- Hash-based navigation with browser Back and Forward support.
+- HTTPS-based camera access.
+
+---
+
+## 🚀 Run Locally
+
+GlowGuide uses a lightweight frontend setup without a traditional build step.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/glowguide.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd glowguide
+```
+
+### 3. Start a local server
+
+For example, using Python:
+
+```bash
+python -m http.server 8000
+```
+
+Open:
+
+```text
+http://localhost:8000
+```
+
+**Note:** Camera access requires HTTPS or localhost. Features requiring Supabase also depend on the project's database and authentication configuration.
+
+---
+
+## ☁️ Deployment
+
+GlowGuide is deployed using Vercel.
+
+**Live Application:** https://glowguide-ten.vercel.app/
+
+### Deploy using Vercel CLI
+
+```bash
+npm install -g vercel
+cd glowguide
+vercel --prod
+```
+
+Choose `Other` as the framework preset, leave the build command empty, and set the output directory to `.`.
+
+### Deploy using GitHub
+
+1. Push the project to a GitHub repository.
+2. Open [Vercel](https://vercel.com/).
+3. Import your GitHub repository.
+4. Select `Other` as the framework preset.
+5. Leave the build command empty.
+6. Set the output directory to `.`.
+7. Deploy!
+
+### Other Hosting Options
+
+- **Netlify:** Drag and drop the project folder at https://app.netlify.com/drop.
+- **GitHub Pages:** Enable GitHub Pages and deploy from the repository's main branch root.
+
+---
+
+## 📂 Project Structure
+
+```text
+GlowGuide/
+│
+├── index.html              # Main application
+├── manifest.webmanifest    # PWA configuration
+├── sw.js                   # Service worker and offline cache
+├── vercel.json             # Vercel hosting configuration
+│
+├── icon.svg                # Application icon
+├── icon-*.png              # PWA icons
+│
+└── README.md               # Project documentation
+```
+
+The frontend is contained in a single HTML file, including its CSS and JavaScript, to keep the application lightweight and easy to deploy.
+
+---
+
+## ⚠️ Current Limitations
+
+GlowGuide is a working project, but there are areas that can be improved further.
+
+- Product catalogue currently uses demo data.
+- Product prices are indicative and may not reflect current retailer prices.
+- Product catalogue updates require manual maintenance.
+- Undertone estimation is approximate and should be confirmed by the user.
+- Formal usability testing has not yet been conducted.
+
+### 🔮 Future Improvements
+
+Some planned directions for further development include:
+
+- Live product data integration from retailers.
+- AI/ML-based skin analysis.
+- More advanced shade matching.
+- Augmented Reality (AR) makeup try-on.
+- Formal usability testing using the System Usability Scale (SUS).
+- Improved recommendation accuracy through real user feedback.
+
+---
+
+## 🌷 Try GlowGuide
+
+Ready to find beauty recommendations that actually fit you?
+
+<p align="center">
+  <a href="https://glowguide-ten.vercel.app/"><b>✨ OPEN GLOWGUIDE ✨</b></a>
+</p>
+
+<p align="center">
+  Made with 💗 for a more personalized beauty experience.
+</p>
+
+---
+
+**GlowGuide — Because beauty recommendations should be about you, not just the product.**
