@@ -63,10 +63,10 @@ Create a beauty profile based on your preferences and skin characteristics.
 
 Your profile becomes the foundation for personalized recommendations.
 
-  <img width="427" height="245" alt="image" src="https://github.com/user-attachments/assets/83fb7fcc-99d9-455c-ac37-df6b07b85489" />
-  <img width="421" height="247" alt="image" src="https://github.com/user-attachments/assets/4e56cc26-f1e6-4547-a1b0-5b51acf8411e" />
+  <img width="421" height="245" alt="image" src="https://github.com/user-attachments/assets/83fb7fcc-99d9-455c-ac37-df6b07b85489" />
+  <img width="421" height="245" alt="image" src="https://github.com/user-attachments/assets/4e56cc26-f1e6-4547-a1b0-5b51acf8411e" />
   <img width="912" height="424" alt="image" src="https://github.com/user-attachments/assets/47447c3c-c0e7-489d-943b-0eb27b8e62e7" />
-  <img width="914" height="382" alt="image" src="https://github.com/user-attachments/assets/d936cf4c-6383-49dd-a394-99ae6a4e8def" />
+  <img width="912" height="382" alt="image" src="https://github.com/user-attachments/assets/d936cf4c-6383-49dd-a394-99ae6a4e8def" />
 
 ### 2. Explainable Product Recommendations
 Not just recommendations — understand why a product matches you.
