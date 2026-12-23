@@ -20,7 +20,6 @@
 
 <p align = "center">
     <img width="932" height="429" alt="image" src="https://github.com/user-attachments/assets/94eb1f68-20ac-4260-8d7f-211a095b4187" />
-    <img width="912" height="424" alt="image" src="https://github.com/user-attachments/assets/47447c3c-c0e7-489d-943b-0eb27b8e62e7" />
 </p>
 ---
 
@@ -46,6 +45,10 @@ Instead of simply displaying popular products, GlowGuide considers individual pr
 
 GlowGuide aims to solve these problems through personalization, explainable recommendations, and a unified beauty experience.
 
+<p align = "center">
+  <img width="421" height="242" alt="image" src="https://github.com/user-attachments/assets/eff63c54-b4f4-4acc-ba40-2b0a9bfd27af" />
+<img width="428" height="243" alt="image" src="https://github.com/user-attachments/assets/674b9332-b62e-4b5a-9b54-154b0a6845c0" />
+</p>
 ---
 
 ## 💄 Features
@@ -63,6 +66,9 @@ Your profile becomes the foundation for personalized recommendations.
 <p align = "center">
     <img width="427" height="245" alt="image" src="https://github.com/user-attachments/assets/83fb7fcc-99d9-455c-ac37-df6b07b85489" />
   <img width="421" height="247" alt="image" src="https://github.com/user-attachments/assets/4e56cc26-f1e6-4547-a1b0-5b51acf8411e" />
+  <img width="912" height="424" alt="image" src="https://github.com/user-attachments/assets/47447c3c-c0e7-489d-943b-0eb27b8e62e7" />
+  <img width="914" height="382" alt="image" src="https://github.com/user-attachments/assets/d936cf4c-6383-49dd-a394-99ae6a4e8def" />
+
 </p>
 
 ### 2. Explainable Product Recommendations
@@ -80,6 +86,9 @@ Every recommended product receives a match percentage based on multiple factors:
 | Popularity | 5% |
 
 The scoring engine calculates a weighted match, applies relevant brand bonuses and avoided-ingredient penalties, and presents the results with understandable explanations.
+<p align = "center">
+<img width="431" height="239" alt="image" src="https://github.com/user-attachments/assets/72843af6-47de-44c8-8f46-6faf6a5e87fd" />
+</p>
 
 ### 3. Shop a Look
 Have a particular makeup aesthetic in mind?
@@ -88,6 +97,10 @@ Have a particular makeup aesthetic in mind?
 - Describe the vibe you're going for.
 - Upload an inspiration photo.
 - Discover products that help recreate the look.
+<p align = "center">
+<img width="934" height="383" alt="image" src="https://github.com/user-attachments/assets/6863a732-a8ef-48a3-a967-9914ec9aa891" />
+<img width="935" height="323" alt="image" src="https://github.com/user-attachments/assets/68ca645a-b181-44df-8f2b-968e60e930c9" />
+</p>
 
 ### 4. Interactive Makeup Tutorials
 Learn how to recreate different looks through guided tutorials.
@@ -98,6 +111,11 @@ Learn how to recreate different looks through guided tutorials.
 - Swipe, keyboard, and voice navigation.
 - Product swap options.
 - Completed tutorials saved to history.
+<p align = "center">
+  <img width="493" height="435" alt="image" src="https://github.com/user-attachments/assets/ef7f623a-eb16-4db3-b92e-9c93d30cc990" />
+  <img width="491" height="409" alt="image" src="https://github.com/user-attachments/assets/7eaef375-65da-4b0e-a4b6-3e96f8715289" />
+</p>
+
 
 ### 5. Smart Product Alternatives
 Don't have a particular product? Find something similar.
@@ -115,6 +133,10 @@ GlowGuide searches your Beauty Bag first and then suggests up to four similar pr
 
 Similarity considers colour family, finish, coverage, skin suitability, and price.
 
+<p align = "center">
+<img width="923" height="439" alt="image" src="https://github.com/user-attachments/assets/197cc885-2c04-4d82-92d2-ee6b111ee5e7" />
+</p>
+
 ### 6. Personalized Skincare Routine
 Build and maintain a daily skincare routine.
 
@@ -123,6 +145,11 @@ Build and maintain a daily skincare routine.
 - Cleanse, tone, treat, moisturize, sunscreen, and other routine steps.
 - Daily completion tracking.
 - Streak tracking to encourage consistency.
+<p align = "center">
+<img width="930" height="334" alt="image" src="https://github.com/user-attachments/assets/9d1bdec2-3b32-426b-8ee7-68e4f5975455" />
+<img width="913" height="334" alt="image" src="https://github.com/user-attachments/assets/3fe21120-5d90-471c-9173-bb778b3ef155" />
+</p>
+
 
 ### 7. Beauty Bag & Wishlist
 Keep your beauty collection organized.
@@ -131,6 +158,12 @@ Keep your beauty collection organized.
 - Save products for later.
 - Maintain your wishlist.
 - Track products used in makeup looks and tutorials.
+<p align = "center">
+<img width="915" height="386" alt="image" src="https://github.com/user-attachments/assets/e89c09c3-99ab-41d2-aa99-ee0bf45153db" />
+<img width="516" height="312" alt="image" src="https://github.com/user-attachments/assets/0074ca51-9d8a-4ded-9178-bec17f5dc536" />
+<img width="420" height="312" alt="image" src="https://github.com/user-attachments/assets/f5416343-c3ea-4b5c-a22f-10768dc255d5" />
+</p>
+
 
 ### 8. Personalized Settings
 Customize the experience to your preferences.
@@ -141,6 +174,9 @@ Customize the experience to your preferences.
 - Animation preferences.
 - Custom start screen.
 - Read-aloud support.
+<p align = "center">
+<img width="921" height="343" alt="image" src="https://github.com/user-attachments/assets/c79a0e37-1fb2-41bd-a556-8f0878d85ad2" />
+</p>
 
 ---
 
