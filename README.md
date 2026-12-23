@@ -60,6 +60,11 @@ Create a beauty profile based on your preferences and skin characteristics.
 
 Your profile becomes the foundation for personalized recommendations.
 
+<p align = "center">
+    <img width="427" height="245" alt="image" src="https://github.com/user-attachments/assets/83fb7fcc-99d9-455c-ac37-df6b07b85489" />
+  <img width="421" height="247" alt="image" src="https://github.com/user-attachments/assets/4e56cc26-f1e6-4547-a1b0-5b51acf8411e" />
+</p>
+
 ### 2. Explainable Product Recommendations
 Not just recommendations — understand why a product matches you.
 
